@@ -1,4 +1,4 @@
-FROM php:8.1.33-fpm
+FROM php:8.3.24-fpm
 
 COPY php.ini /usr/local/etc/php/
 
